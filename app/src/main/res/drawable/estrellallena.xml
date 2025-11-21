@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Estrella -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,10
+                          L120,70
+                          L180,70
+                          L130,110
+                          L150,170
+                          L100,130
+                          L50,170
+                          L70,110
+                          L20,70
+                          L80,70
+                          Z"/>
+</vector>
